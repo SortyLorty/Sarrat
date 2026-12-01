@@ -1,4 +1,4 @@
-const V="sarrat-v1";
+const V="sarrat-v2";
 const FILES=["./","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png"];
 /* risposte senza redirect: Safari rifiuta di usarle per aprire la pagina */
 function clean(r){return r.redirected?r.blob().then(b=>new Response(b,{status:200,headers:r.headers})):Promise.resolve(r)}
